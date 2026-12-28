@@ -1,0 +1,45 @@
+============================================================
+STEP 2 COMPLETE: DATA CLEANING & EDA SUMMARY
+============================================================
+DATA CLEANING AUDIT
+  Raw dataset shape          : 7,061 rows x 21 cols
+  Casing/whitespace fixed    : 23 values
+  Duplicate rows removed     : 18
+  Blank TotalCharges (' ')   : 14 converted to NaN
+  NaN MonthlyCharges imputed : 15 (tier median)
+  NaN TotalCharges imputed   : 34 (0 for tenure=0, else monthly*tenure)
+  Clean dataset shape        : 7,043 rows x 21 cols
+  Remaining nulls / dups     : 0 / 0
+
+KEY BUSINESS & CHURN METRICS
+  Overall churn rate         : 35.84% (2,524 Yes / 4,519 No)
+  Monthly revenue at risk    : $190,661.25 (from churned customers)
+  Median tenure (No vs Yes)  : 33.0 mo vs 12.0 mo
+  Mean monthly charge (No/Y) : $59.66 vs $75.54
+
+CHURN RATE BY CONTRACT TYPE
+  Month-to-month            : 55.35%
+  One year                  : 17.82%
+  Two year                  : 6.59%
+
+CHURN RATE BY PAYMENT METHOD
+  Electronic check          : 39.80%
+  Bank transfer (automatic) : 34.45%
+  Mailed check              : 33.82%
+  Credit card (automatic)   : 33.29%
+
+CHURN RATE BY INTERNET SERVICE
+  Fiber optic               : 49.60%
+  DSL                       : 33.24%
+  No                        : 11.96%
+
+SAVED OUTPUTS
+  data/customer_churn_clean.csv
+  outputs/eda_summary.txt
+  outputs/charts/01_churn_distribution.png
+  outputs/charts/02_churn_by_contract_and_payment.png
+  outputs/charts/03_churn_by_internet_and_addons.png
+  outputs/charts/04_tenure_monthly_distributions.png
+  outputs/charts/05_churn_by_demographics.png
+  outputs/charts/06_correlation_heatmap.png
+============================================================

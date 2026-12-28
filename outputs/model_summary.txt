@@ -1,0 +1,51 @@
+================================================================
+STEP 3 COMPLETE: MODELING, IMBALANCE HANDLING & SHAP SUMMARY
+================================================================
+Best Model Selected  : LogReg (Baseline)
+SHAP Explainer Used  : LinearExplainer (400 test samples)
+High-Risk Waterfall  : CUST-00860 (pred. churn risk = 94.6%)
+
+TEST SET MODEL COMPARISON (sorted by ROC-AUC, threshold = 0.50)
+                 Model  CV_ROC_AUC  CV_F1  CV_Recall  Accuracy  Precision  Recall     F1  ROC_AUC  PR_AUC
+     LogReg (Baseline)      0.8646 0.7163     0.7053    0.7984     0.7317  0.6911 0.7108   0.8699  0.7746
+     LogReg (Balanced)      0.8644 0.7242     0.7994    0.7949     0.6800  0.8079 0.7385   0.8697  0.7744
+ Random Forest (SMOTE)      0.8558 0.7121     0.7355    0.7977     0.7007  0.7604 0.7293   0.8648  0.7754
+       XGBoost (SMOTE)      0.8529 0.7053     0.7078    0.7935     0.7098  0.7168 0.7133   0.8605  0.7572
+XGBoost (Class Weight)      0.8513 0.7108     0.7642    0.7800     0.6655  0.7762 0.7166   0.8597  0.7642
+
+CLASSIFICATION REPORT — LogReg (Baseline)
+               precision    recall  f1-score   support
+
+Retained (No)     0.8326    0.8584    0.8453       904
+Churned (Yes)     0.7317    0.6911    0.7108       505
+
+     accuracy                         0.7984      1409
+    macro avg     0.7821    0.7747    0.7781      1409
+ weighted avg     0.7964    0.7984    0.7971      1409
+
+TOP 10 GLOBAL CHURN DRIVERS (Mean |SHAP|)
+  tenure                            : 0.7970
+  Contract_Month-to-month           : 0.5971
+  Contract_Two year                 : 0.4328
+  MonthlyCharges                    : 0.4121
+  Dependents_Yes                    : 0.1659
+  InternetService_DSL               : 0.1612
+  PaymentMethod_Electronic check    : 0.1345
+  InternetService_Fiber optic       : 0.1270
+  TechSupport_Yes                   : 0.1211
+  PaperlessBilling_No               : 0.1200
+
+SAVED MODEL ARTIFACTS
+  outputs/models/best_churn_model.joblib
+  outputs/models/model_metadata.json
+  outputs/models/model_comparison.csv
+  outputs/models/shap_background.joblib
+
+SAVED CHARTS (07–12)
+  outputs/charts/07_model_comparison.png
+  outputs/charts/08_roc_pr_curves.png
+  outputs/charts/09_confusion_matrix_best_model.png
+  outputs/charts/10_shap_summary_beeswarm.png
+  outputs/charts/11_shap_feature_importance_bar.png
+  outputs/charts/12_shap_waterfall_high_risk.png
+================================================================
