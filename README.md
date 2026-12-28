@@ -102,37 +102,23 @@ customer-churn-prediction/
 | XGBoost (SMOTE) | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` | `[...]` |
 
 ---
+## Streamlit Dashboard Screenshots
 
-## Visual Highlights
-
-### Exploratory Data Analysis
-| Overall Churn Distribution | Contract & Payment Drivers |
-|---|---|
-| ![Churn Distribution](outputs/charts/01_churn_distribution.png) | ![Contract and Payment](outputs/charts/02_churn_by_contract_and_payment.png) |
-
-| Internet & Add-on Stickiness | Tenure & Billing Distributions |
-|---|---|
-| ![Internet and Add-ons](outputs/charts/03_churn_by_internet_and_addons.png) | ![Tenure and Monthly Charges](outputs/charts/04_tenure_monthly_distributions.png) |
-
-### Model Evaluation & SHAP Explainability
-| ROC & Precision-Recall Curves | Confusion Matrix (Best Model) |
-|---|---|
-| ![ROC and PR Curves](outputs/charts/08_roc_pr_curves.png) | ![Confusion Matrix](outputs/charts/09_confusion_matrix_best_model.png) |
-
-| Global SHAP Beeswarm Summary | Top 15 Global Churn Drivers |
-|---|---|
-| ![SHAP Beeswarm](outputs/charts/10_shap_summary_beeswarm.png) | ![SHAP Importance](outputs/charts/11_shap_feature_importance_bar.png) |
-
-### Streamlit Dashboard Screenshots
 | Executive Overview | Live Churn Risk Predictor |
 |---|---|
-| ![Overview](outputs/screenshots/01_overview.png) | ![Live Predictor](outputs/screenshots/03_live_predictor_high_risk.png) |
+| ![Executive Overview](<img width="1600" height="809" alt="image" src="https://github.com/user-attachments/assets/fff5cd21-517c-4504-9c4f-7a014acac7b8" />
+) | ![Live Churn Risk Predictor](<img width="1600" height="874" alt="image" src="https://github.com/user-attachments/assets/25cd1eba-37ed-4d46-b1ac-fdf9149381d6" />
+) |
 
 | Interactive EDA | Model Performance & SHAP |
 |---|---|
-| ![Interactive EDA](outputs/screenshots/02_eda.png) | ![Model Performance](outputs/screenshots/04_model_performance.png) |
+| ![Interactive EDA](<img width="1600" height="824" alt="image" src="https://github.com/user-attachments/assets/f9e6f6bf-1717-4f92-b6b8-a547842cddab" />
+)
+| ![Model Performance and SHAP](<img width="1600" height="875" alt="image" src="https://github.com/user-attachments/assets/1e815da4-dd8d-44c0-b0c4-7f16cbf4c5ee" />
+) |
 
 ---
+
 
 ## How to Run Locally
 
